@@ -1,5 +1,7 @@
 # Thresholding and Image Segmentation
 
+![Preview of thresholding_and_image_segmentation](docs/preview.webp)
+
 This project demonstrates various image processing techniques including edge detection and thresholding using Python and OpenCV.
 
 ## Table of Contents
